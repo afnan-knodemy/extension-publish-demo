@@ -1,0 +1,43 @@
+{
+  "name": "test-ext-dev",
+  "displayName": "test-ext-dev",
+  "description": "a place to learn bruh",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.1"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "test-ext-dev.helloWorld",
+      "title": "GG Brother Back to the lobby"
+    },
+    {
+      "command": "test-ext-dev.secondCmd",
+      "title": "Fire in the hole"
+    },
+    {
+      "command": "test-ext-dev.uppercaseSelection",
+      "title": "Convert to Upper Case"
+    }
+  ]
+    
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.103.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.1",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
